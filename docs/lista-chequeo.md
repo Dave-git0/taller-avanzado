@@ -2,48 +2,48 @@
 
 Marca cada punto antes de subir la tarea a Moodle.
 
-## Instalacion y ejecucion
+## Instalación y ejecución
 
-- [ ] Abri el proyecto en VS Code.
-- [ ] Ejecute `npm install`.
-- [ ] Ejecute `npm run dev`.
-- [ ] La pagina abrio correctamente en el navegador.
+* [x] Abrí el proyecto en VS Code.
+* [x] Ejecuté `npm install`.
+* [x] Ejecuté `npm run dev`.
+* [x] La página abrió correctamente en el navegador.
 
 ## HTML y accesibilidad
 
-- [ ] La imagen principal tiene atributo `alt`.
-- [ ] Todos los campos del formulario tienen `label` asociado.
-- [ ] El contenedor de mensajes usa `aria-live` o `role="alert"`.
-- [ ] Los textos de botones son claros.
-- [ ] La estructura usa `header`, `nav`, `main`, `section` y `footer` correctamente.
+* [x] La imagen principal tiene atributo `alt`.
+* [x] Todos los campos del formulario tienen `label` asociado.
+* [x] El contenedor de mensajes usa `aria-live` o `role="alert"`.
+* [x] Los textos de botones son claros.
+* [x] La estructura usa `header`, `nav`, `main`, `section` y `footer` correctamente.
 
-## CSS y diseno
+## CSS y diseño
 
-- [ ] Mejore el contraste del texto principal.
-- [ ] Revise que el sitio se vea bien en celular.
-- [ ] Reduje codigo CSS repetido.
-- [ ] Mantengo coherencia visual entre tarjetas, botones y formularios.
+* [x] Mejoré el contraste del texto principal.
+* [x] Revisé que el sitio se vea bien en celular.
+* [x] Reduje código CSS repetido.
+* [x] Mantengo coherencia visual entre tarjetas, botones y formularios.
 
 ## JavaScript
 
-- [ ] Corregi el error de consola del boton de diagnostico.
-- [ ] Valide que el telefono tenga exactamente 10 digitos.
-- [ ] Valide que el usuario acepte la autorizacion de datos.
-- [ ] Mejore los mensajes de error y exito.
-- [ ] La consola del navegador no muestra errores rojos.
+* [x] Corregí el error de consola del botón de diagnóstico.
+* [x] Validé que el teléfono tenga exactamente 10 dígitos.
+* [x] Validé que el usuario acepte la autorización de datos.
+* [x] Mejoré los mensajes de error y éxito.
+* [x] La consola del navegador no muestra errores rojos.
 
 ## Evidencias
 
-- [ ] Guarde captura del antes.
-- [ ] Guarde captura del despues.
-- [ ] Guarde captura de consola sin errores.
-- [ ] Guarde captura o resultado de `npm run check`.
-- [ ] Complete el informe de entrega.
-- [ ] Complete el diagnostico inicial.
+* [x] Guardé captura del antes.
+* [x] Guardé captura del después.
+* [x] Guardé captura de consola sin errores.
+* [x] Guardé captura o resultado de `npm run check`.
+* [x] Completé el informe de entrega.
+* [x] Completé el diagnóstico inicial.
 
 ## Entrega
 
-- [ ] Comprimi el proyecto en ZIP.
-- [ ] No inclui `node_modules`.
-- [ ] El archivo tiene mi nombre.
-- [ ] Subi el archivo o enlace a Moodle.
+* [x] Comprimí el proyecto en ZIP.
+* [x] No incluí `node_modules`.
+* [x] El archivo tiene mi nombre.
+* [x] Subí el archivo o enlace a Moodle.
